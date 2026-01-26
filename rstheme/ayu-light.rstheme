@@ -18,7 +18,7 @@
 }
 
 .ace_cursor {
-  color: #FF9940;
+  color: #FA8D3E;
 }
 
 .ace_marker-layer .ace_selection {
@@ -60,94 +60,114 @@
   color: #3B3A32;
 }
 
-
+/* Keywords (if, else, for, while, function, etc.) */
 .ace_keyword {
   color: #FA8D3E;
-
 }
 
+/* Operators (+, -, =, <-, etc.) */
 .ace_keyword.ace_operator {
-  color: #ED9366;
-
+  color: #F2A191;
 }
 
+.ace_operator {
+  color: #F2A191;
+}
+
+/* Constants and special values */
 .ace_constant {
   color: #A37ACC;
-
 }
 
+/* Language constants (TRUE, FALSE, NULL, NA, etc.) */
 .ace_constant.ace_language {
   color: #4CBF99;
-
 }
 
+/* Numeric constants */
 .ace_constant.ace_numeric {
-  color: #E6BA7E;
-
+  color: #A37ACC;
 }
 
+/* Function names */
 .ace_support.ace_function {
   color: #F2AE49;
-
 }
 
+.ace_function {
+  color: #F2AE49;
+}
+
+.ace_entity.ace_name.ace_function {
+  color: #F2AE49;
+}
+
+/* Types and classes */
 .ace_support.ace_type {
-  color: #6C7680;
-
+  color: #55B4D4;
 }
 
+/* Strings */
 .ace_string {
   color: #86B300;
-
 }
 
+/* Comments */
 .ace_comment {
   color: #ABB0B6;
-
 }
 
+/* Variables */
 .ace_variable {
-  color: #6C7680;
-
+  color: #399EE6;
 }
 
+.ace_identifier {
+  color: #399EE6;
+}
+
+/* Tags (for HTML/XML) */
 .ace_meta.ace_tag {
   color: #55B4D4;
-
 }
 
+/* Markup headings */
 .ace_markup.ace_heading {
   color: #F07171;
-
 }
 
 .ace_marker-layer .ace_active_debug_line {
   color: #F51818;
-
   position: absolute;
   z-index: -1;
 }
+
 .nocolor.ace_editor .ace_line span {
   color: #fa8d3e !important;
 }
+
 .ace_bracket {
   margin: 0 !important;
   border: 0 !important;
   background-color: rgba(192, 192, 192, 0.5);
 }
+
 .ace_marker-layer .ace_foreign_line {
   position: absolute;
   z-index: -1;
   background-color: #F3F4F4;
 }
+
 .ace_marker-layer .ace_find_line {
   position: absolute;
   z-index: -1;
   background-color: #ECEDEE;
 }
+
 .ace_console_error {
   background-color: #ECEDEE;
 }
+
 .terminal {
   background-color: #fafafa;
   color: #6c7680;
@@ -157,28 +177,34 @@
   -ms-user-select: none;
   -webkit-user-select: none;
 }
+
 .terminal.xterm-cursor-style-block.focus:not(.xterm-cursor-blink-on) .terminal-cursor {
   background-color: #333;
   color: #CCC;
 }
+
 .terminal.focus.xterm-cursor-style-bar:not(.xterm-cursor-blink-on) .terminal-cursor::before,
 .terminal.focus.xterm-cursor-style-underline:not(.xterm-cursor-blink-on) .terminal-cursor::before {
   content: '';
   position: absolute;
   background-color: #333;
 }
+
 .terminal:not(.focus) .terminal-cursor {
   outline: 1px solid #333;
   outline-offset: -1px;
 }
+
 .terminal .xterm-selection div {
    position: absolute;
    background-color: #333;
 }
+
 .terminal .xterm-viewport {
   background-color: #fafafa;
   overflow-y: scroll;
 }
+
 .xtermInvertColor { color: #fafafa; }
 .xtermInvertBgColor { background-color: #6c7680; }
 .xtermBold { font-weight: bold; }
@@ -699,6 +725,7 @@
 .xtermBgColor254 { background-color: #e4e4e4; }
 .xtermColor255 { color: #eeeeee !important; }
 .xtermBgColor255 { background-color: #eeeeee; }
+
 .rstudio-themes-flat.editor_dark.ace_editor_theme a {
    color: #FFF !important;
 }
@@ -714,4 +741,3 @@
 .ace_layer.ace_marker-layer {
    z-index: 1;
 }
-
