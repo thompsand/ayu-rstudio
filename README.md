@@ -56,13 +56,13 @@ Rscript build_themes.R
 ```
 
 ### Screenshots
-These show the previous version of the themes and need retaking.
+These were rendered from the theme files in Ace, the code editor RStudio is built on, with **Highlight R function calls** and **Use rainbow parentheses** turned on.
 
 #### Mirage
 ![Mirage](assets/mirage.png)
 
-#### Light
-![Light](assets/light.png)
-
 #### Dark
 ![Dark](assets/dark.png)
+
+#### Light
+![Light](assets/light.png)
