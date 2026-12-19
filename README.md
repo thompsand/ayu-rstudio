@@ -59,10 +59,10 @@ Rscript build_themes.R
 These were rendered from the theme files in Ace, the code editor RStudio is built on. Function calls and nested brackets were coloured to match RStudio with **Highlight R function calls** and **Use rainbow parentheses** turned on.
 
 #### Mirage
-![Mirage](assets/mirage.png)
+![Mirage](assets/ayu-mirage.png)
 
 #### Dark
-![Dark](assets/dark.png)
+![Dark](assets/ayu-dark.png)
 
 #### Light
-![Light](assets/light.png)
+![Light](assets/ayu-light.png)
